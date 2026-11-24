@@ -3,6 +3,8 @@
 Homebrew formulae for macOS and Linux.
 
 ```sh
+brew tap GutiNicolas/tap
+brew trust --formula GutiNicolas/tap/release-cli   # Homebrew 7 and later
 brew install GutiNicolas/tap/release-cli
 ```
 
